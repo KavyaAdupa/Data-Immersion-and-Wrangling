@@ -1,2 +1,19 @@
-# Data-Immersion-and-Wrangling
-Successfully completed a task on Data Immersion and Data Wrangling using Python, Pandas, and NumPy. Worked on exploring datasets, understanding data structures, identifying missing values, removing duplicates, cleaning inconsistent data, and transforming raw data into a structured format. This experience enhanced my practical knowledge in data 
+# Data Immersion and Wrangling Project
+
+## Tools Used
+- Python
+- Pandas
+- NumPy
+
+## Project Description
+This project performs data immersion and data wrangling on a sales dataset.
+
+## Features
+- Handling missing values
+- Removing duplicates
+- Data cleaning
+- Statistical analysis
+
+## How to Run
+1. Install pandas and numpy
+2. Run the Python file
